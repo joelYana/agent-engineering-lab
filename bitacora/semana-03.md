@@ -34,6 +34,8 @@ Domingo 22 nov: día en cero sin aviso. Fuera todo el día y al regresar a cada 
 
 Lunes 23 nov: día en cero sin aviso. Día repleto de exposiciones en la universidad
 
+Miercoles 25 nov: descanso planificado por el laboratorio de Sistemas Operativos del jueves 26, avisado el 25 nov
+
 ## Siguiente paso
 
 ## Pendientes
@@ -55,5 +57,7 @@ Los de la semana 2:
 - **Fecha límite:** Cerrar la semana 3 como máximo el lunes 23 de noviembre.
 
 Modificado el 21 nov: cierre movido al miércoles 25 por el día en cero del jueves 19 y el retraso del día 16
+
+Modificado el 26 nov: cierre movido al domingo 29. D17 jueves, D18 viernes, D19 y D20 sábado, D21 domingo, por los días en 0 del 21 al 23
 
 ### Nuevos acuerdos
