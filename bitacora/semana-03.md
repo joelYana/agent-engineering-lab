@@ -14,7 +14,7 @@
 | D20 |            |        | 
 | D21 |            |        |
 
-Días en cero: 4. Con aviso: 0.
+Días en cero: 6. Con aviso: 0.
 
 ## Qué funcionó
 
@@ -36,11 +36,15 @@ Lunes 23 nov: día en cero sin aviso. Día repleto de exposiciones en la univers
 
 Miercoles 25 nov: descanso planificado por el laboratorio de Sistemas Operativos del jueves 26, avisado el 25 nov
 
+Viernes 27 nov: día en cero sin aviso; era el día previo al laboratorio de Sistemas de Negocios del sábado
+
+Sabado 28 nov: día en cero sin aviso. Dia para descansar que no avise 
+
 ## Siguiente paso
 
 ## Pendientes
 
-Hablar con mi papá a más tardar el jueves 26: cuándo empiezo con los casos golden, cuántas horas les dedico y validar los acuerdos. El jueves 19 y el domingo 22 no se pudo cumplir.
+Hablar con mi papá a más tardar el lunes 30: cuándo empiezo con los casos golden, cuántas horas les dedico y validar los acuerdos. El jueves 19 y el domingo 22 no se pudo cumplir. El jueves 26 no se pudo porque mi papá se fue de viaje.
 
 ## Reflexión
 
@@ -59,5 +63,7 @@ Los de la semana 2:
 Modificado el 21 nov: cierre movido al miércoles 25 por el día en cero del jueves 19 y el retraso del día 16
 
 Modificado el 26 nov: cierre movido al domingo 29. D17 jueves, D18 viernes, D19 y D20 sábado, D21 domingo, por los días en 0 del 21 al 23
+
+Modificado el 29 nov: cierre movido al martes 1 de dic. Hoy dia 17, lunes 18 y 19 con conversación de Golden, y martes el 20 y 21, por los días en 0 del 27 y 28
 
 ### Nuevos acuerdos
