@@ -1,4 +1,4 @@
-from cs50p.pset5.twttr.twttr import shorten
+from twttr import shorten
 
 def test_minusculas():
     assert shorten("hola") == "hl"
