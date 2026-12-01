@@ -11,7 +11,7 @@
 | D17 |  30 nov    |  99h   | 
 | D18 |  30 nov    |  3h    |
 | D19 |  1 dic     |  7h    | 
-| D20 |            |        | 
+| D20 |  1 dic     |  4h    | 
 | D21 |            |        |
 
 Días en cero: 6. Con aviso: 0.
