@@ -17,6 +17,10 @@ from calculadora_sisop import promedio, nota_min_final, mensaje_resultado, valid
 # caso 7: 20 -> 20
 # caso 8: 18 -> 18
 
+# Comportamientos sin test: lista vacía y pide_nota
+# promedio([]) lanza StatisticsError 
+# pide_nota no se prueba porque espera al teclado.
+
 def test_nota_min_caso1():
     assert nota_min_final(promedio([15, 20, 20, 18, 20, 13]), 20, 8) == 2
 
@@ -90,3 +94,6 @@ def test_es_20():
 
 def test_es_18():
     assert valida_texto("18") == 18
+
+def test_espacios():
+    assert valida_texto(" 15 ") == 15

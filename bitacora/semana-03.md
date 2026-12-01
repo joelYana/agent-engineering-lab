@@ -20,6 +20,8 @@ Días en cero: 6. Con aviso: 0.
 
 - Se comprobó en vez de suponer, con la función de promedio, pensaba que devolvía 0, pero al ejecutar lanzo ZeroDivisionError, ningun test me lo hubiera mostrado sin probarlo por mi cuenta
 
+- En test_calculadora_sisop mi predicción era que lanzaría ValueError, y no lo hizo: int() ignora los espacios al inicio y al final, así que int(" 15 ") devuelve 15, es la segunda vez en la semana que una suposición sobre mi propio código resulta falsa
+
 ## Qué falló o me costó
 
 ## Pausa
