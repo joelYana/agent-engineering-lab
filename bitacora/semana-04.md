@@ -5,24 +5,27 @@
 - Lei la guia de buenas practicas
 - Abri claude code en modo plan y audite la IA con mi codigo de la calculadora
 - Cree CLAUDE.md
+- Elegir la nueva feature de la calculadora nueva para cualquier curso y su especificacion en SPEC.md con la ayuda de claude code
 
 ## Horas (tiempo transcurrido desde que abro el día hasta que lo cierro)
 
 | Día | Cerrado el | Tiempo |
 |-----|------------|--------|
 | D22 |  8 dic     |  35h   | 
-| D23 |      |     | 
+| D23 |  13 dic    |  4h    | 
 | D24 |      |     | 
 | D25 |      |     |
 | D26 |      |     | 
 | D27 |      |     | 
 | D28 |      |     |
 
-Días en cero: 3. Con aviso: 0.
+Días en cero: 6. Con aviso: 0.
 
 ## Qué funcionó
 
 - Comprobe que decia Claude acerca de como funciobaba mi calculadora y cual era su proposito, la primera linea menciono que era saber la nota minima necesaria en el final para aprobar el curso. Mi prediccion fallo, Claude si señalo correctamente el proposito.
+
+- Comprobe en la terminal que lo que menciono Claude que el promedio con float salia 20 era falso y lo corregi. 
 
 ## Qué falló o me costó
 
@@ -42,6 +45,14 @@ Domingo 6 dic: D22 trabajado en dia de descanso, en la noche se movio el corte d
 
 Lunes 7 dic: plan era cerrar en la mañana y empece 11:36 pm
 
+Martes 8 dic: Día en 0 sin aviso; a las 2:22 p. m. dije que confirmaría antes de las 9 y no lo hice.
+
+Miércoles 9 y jueves 10 dic: Descanso planificado por el final de Sistemas Operativos.
+
+Viernes 11 dic: Día en 0 sin aviso; me tomé el día después del examen.
+
+Sábado 12 dic: Día en 0 sin aviso; evento de fin de finales y olvidé avisar.
+
 ## Siguiente paso
 
 
@@ -52,7 +63,7 @@ Lunes 7 dic: plan era cerrar en la mañana y empece 11:36 pm
 
 - Permisos de cmputer use y los conectores para el día 26
 
-- Preguntas de los golden a mi papa el sabado 12
+- Preguntas de los golden a mi papá, a más tardar el miércoles 16
 
 ## Reflexión
 
@@ -60,6 +71,7 @@ Lunes 7 dic: plan era cerrar en la mañana y empece 11:36 pm
 
 ## Acuerdos
 
+Modificado el 13 dic: cierre movido al miércoles 16 por los días en cero del 8, el 11 y el 12.
 
 
 ### Nuevos acuerdos
