@@ -7,6 +7,7 @@
 - Cree CLAUDE.md
 - Elegir la nueva feature de la calculadora nueva para cualquier curso y su especificacion en SPEC.md con la ayuda de claude code
 - Cree test_calculadora_cursos.py y calculadora_cursos.py con funciones sin implementar
+- Implementar las 4 funciones en calculadora_cursos, con 155 tests en verde
 
 ## Horas (tiempo transcurrido desde que abro el día hasta que lo cierro)
 
@@ -15,7 +16,7 @@
 | D22 |  8 dic     |  35h   | 
 | D23 |  13 dic    |  4h    | 
 | D24 |  14 dic    |  3h    | 
-| D25 |      |     |
+| D25 |  15 dic    |   15h  |
 | D26 |      |     | 
 | D27 |      |     | 
 | D28 |      |     |
@@ -29,6 +30,12 @@ Días en cero: 6. Con aviso: 0.
 - Comprobe en la terminal que lo que menciono Claude que el promedio con float salia 20 era falso y lo corregi. 
 
 - El rojo de la salida de pytests por NotImplementedError prueba que los tests llaman a la función, pero no que comparen bien. 
+
+- Comparar como cambia el programa cambiando las condiciones en el or, como en la funcion promedio de calculadora_cursos, y cotejar que invirtiendo salia TypeError
+
+- Usar Fraction en vez de promedio en nota_minima_examen_final, se usa porque promedio devuelve un float cortado, mientras que Fraction lo guarda en numerador/denominador. Antes de math.ceil eso importa, porque un decimal cortado hace que la nota suba un punto en algun caso.
+
+- Type en lugar de isinstance, isinstance(True, int) da True, porque bool es un tipo de int, type(True) es bool y por eso type si rechaza True,
 
 ## Qué falló o me costó
 
