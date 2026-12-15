@@ -1,3 +1,7 @@
+import math
+from fractions import Fraction
+
+
 def promedio(notas: list[int]) -> float:
     if not notas:
         raise ValueError("La lista de notas está vacía")
@@ -27,7 +31,14 @@ def validar(curso: dict, notas: dict) -> None:
 
 
 def nota_minima_examen_final(curso: dict, notas: dict) -> int:
-    raise NotImplementedError
+    validar(curso, notas)
+    total_pesos = sum(curso.values())
+    acumulado = Fraction(0)
+    for nombre, nota in notas.items():
+        valor = Fraction(sum(nota), len(nota)) if isinstance(nota, list) else nota
+        acumulado += curso[nombre] * valor
+    # Fraction evita errores de decimales al redondear hacia arriba
+    return math.ceil((Fraction(21, 2) * total_pesos - acumulado) / curso["examen_final"])
 
 
 def mensaje_curso(curso: dict, notas: dict) -> str:
