@@ -1,6 +1,8 @@
 import math
 from fractions import Fraction
 
+from calculadora_sisop import mensaje_resultado
+
 
 def promedio(notas: list[int]) -> float:
     if not notas:
@@ -42,4 +44,4 @@ def nota_minima_examen_final(curso: dict, notas: dict) -> int:
 
 
 def mensaje_curso(curso: dict, notas: dict) -> str:
-    raise NotImplementedError
+    return mensaje_resultado(nota_minima_examen_final(curso, notas))
