@@ -75,6 +75,8 @@ Sábado 12 dic: Día en 0 sin aviso; evento de fin de finales y olvidé avisar.
 
 - Preguntas de los golden a mi papá, a más tardar el miércoles 16
 
+- Cada requisito no tiene su test, se probo al romper el codigo quitando Fraction, la linea 58 no tiene test que la detecte, o agrego un caso donde float y Fraction den resultados distintos o lo sacamos, lo decidimos el dia 27
+
 ## Reflexión
 
 
