@@ -8,6 +8,9 @@
 - Elegir la nueva feature de la calculadora nueva para cualquier curso y su especificacion en SPEC.md con la ayuda de claude code
 - Cree test_calculadora_cursos.py y calculadora_cursos.py con funciones sin implementar
 - Implementar las 4 funciones en calculadora_cursos, con 155 tests en verde
+- Experimente rompiendo el código de calculadora_cursos con 3 puntos para ver cuantos tests se caian y ver inconsistencias
+- Realice la revisión con el subagente para ver que las implementaciones de calculadora cursos y los tests esten de acuerdo con el SPEC.md.
+- Agregue tres reglas deny en .claude/settings.json.
 
 ## Horas (tiempo transcurrido desde que abro el día hasta que lo cierro)
 
@@ -16,12 +19,12 @@
 | D22 |  8 dic     |  35h   | 
 | D23 |  13 dic    |  4h    | 
 | D24 |  14 dic    |  3h    | 
-| D25 |  15 dic    |   15h  |
-| D26 |      |     | 
+| D25 |  15 dic    |  15h   |
+| D26 |  17 dic    |  4h    | 
 | D27 |      |     | 
 | D28 |      |     |
 
-Días en cero: 6. Con aviso: 0.
+Días en cero: 7. Con aviso: 0.
 
 ## Qué funcionó
 
@@ -35,11 +38,13 @@ Días en cero: 6. Con aviso: 0.
 
 - Usar Fraction en vez de promedio en nota_minima_examen_final, se usa porque promedio devuelve un float cortado, mientras que Fraction lo guarda en numerador/denominador. Antes de math.ceil eso importa, porque un decimal cortado hace que la nota suba un punto en algun caso.
 
-- Type en lugar de isinstance, isinstance(True, int) da True, porque bool es un tipo de int, type(True) es bool y por eso type si rechaza True,
+- Type en lugar de isinstance, isinstance(True, int) da True, porque bool es un tipo de int, type(True) es bool y por eso type si rechaza True.
+
+- Al romper el código interprete que los tests que usan una determinada funcion que es cambiada no significa que se vaya a caer, como fue en el caso del cambio de not isinstance en promedio el cual no toco el test de promedio ya que no involucraba al cambio hecho
 
 ## Qué falló o me costó
 
-
+- Falle en las dos predicciones de romper el código, con la rotura 1 y la de Faction por float.
 
 ## Pausa
 
@@ -63,6 +68,10 @@ Viernes 11 dic: Día en 0 sin aviso; me tomé el día después del examen.
 
 Sábado 12 dic: Día en 0 sin aviso; evento de fin de finales y olvidé avisar.
 
+Martes 15 dic: Cerré el D25; el D26 no se hizo por el gym y un compromiso.
+
+Miércoles 16 dic: Día en 0 sin aviso; me tomé el día.
+
 ## Siguiente paso
 
 
@@ -71,9 +80,9 @@ Sábado 12 dic: Día en 0 sin aviso; evento de fin de finales y olvidé avisar.
 
 - test_default sin assert -> cs50p/clase5/test_hello.py y cs50p/clase5/test/test_hello.py, línea 4 en ambos
 
-- Permisos de cmputer use y los conectores para el día 26
+- Permisos de cmputer use y los conectores para el día 26. (Resuelta: bloqueé computer use y los conectores en este repo con reglas deny, porque el proyecto no los necesita y no quiero que Claude tome capturas ni toque datos de M4G)
 
-- Preguntas de los golden a mi papá, a más tardar el miércoles 16
+- Preguntas de los golden a mi papá: hoy jueves 17, sin más cambios. 
 
 - Cada requisito no tiene su test, se probo al romper el codigo quitando Fraction, la linea 58 no tiene test que la detecte, o agrego un caso donde float y Fraction den resultados distintos o lo sacamos, lo decidimos el dia 27
 
@@ -84,6 +93,8 @@ Sábado 12 dic: Día en 0 sin aviso; evento de fin de finales y olvidé avisar.
 ## Acuerdos
 
 Modificado el 13 dic: cierre movido al miércoles 16 por los días en cero del 8, el 11 y el 12.
+
+Modificado el 17 dic: cierre movido al viernes 18 por el día en cero del 16.
 
 
 ### Nuevos acuerdos
