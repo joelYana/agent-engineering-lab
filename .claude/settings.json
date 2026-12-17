@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(/cs50p/**)",
+      "mcp__claude_ai_*",
+      "mcp__computer-use__*"
+    ]
+  }
+}
