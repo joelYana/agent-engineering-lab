@@ -90,9 +90,10 @@ Está terminado cuando `test_calculadora_cursos.py` comprueba lo siguiente y pas
 2. Otro curso: `{"controles": 1, "ex1": 2, "examen_final": 2}` con `{"controles": [12, 14, 16], "ex1": 10}` da 10.
 3. Promedio periodico: `{"practicas": 7, "ta": 1, "examen_final": 2}` con `{"practicas": [9, 9, 9, 9, 9, 8, 8], "ta": 6}` da 19.
 4. Resultado mayor que 20: `{"ex1": 1, "examen_final": 1}` con `{"ex1": 0}` da 21.
-5. Cada fila de la tabla de entradas inválidas lanza `ValueError`; las notas 0 y 20 se aceptan.
-6. `mensaje_curso` devuelve el texto exacto de cada fila de la tabla de mensajes, y lanza `ValueError` con entradas inválidas.
-7. Los 59 tests actuales siguen pasando (`.venv/bin/python -m pytest` desde la raíz).
+5. Exactitud: {"practicas": 21, "examen_final": 5} con {"practicas": [9, 9, 9, 9, 9, 8, 8]} da 18 (con float daría 19).
+6. Cada fila de la tabla de entradas inválidas lanza `ValueError`; las notas 0 y 20 se aceptan.
+7. `mensaje_curso` devuelve el texto exacto de cada fila de la tabla de mensajes, y lanza `ValueError` con entradas inválidas.
+8. Los 59 tests actuales siguen pasando (`.venv/bin/python -m pytest` desde la raíz).
 
 Los casos esperados se escriben como comentarios al inicio del archivo de tests antes de escribir los tests.
 

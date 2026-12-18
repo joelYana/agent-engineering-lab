@@ -9,6 +9,7 @@
 # Otro curso: controles 1, ex1 2, examen_final 2; controles 12, 14, 16; ex1 10 -> 10
 # Promedio periódico: practicas 7, ta 1, examen_final 2;
 #   prácticas 9, 9, 9, 9, 9, 8, 8; ta 6 -> 19
+# Exactitud: practicas 21, examen_final 5; prácticas 9, 9, 9, 9, 9, 8, 8 -> 18 (con float sale 19)
 # Mayor que 20: ex1 1, examen_final 1; ex1 0 -> 21
 
 # Entradas inválidas (todas -> ValueError)
@@ -107,11 +108,14 @@ def test_promedio_invalido(notas):
             19,
         ),
         ({"ex1": 1, "examen_final": 1}, {"ex1": 0}, 21),
+        ({"practicas": 21, "examen_final": 5},
+          {"practicas": [9, 9, 9, 9, 9, 8, 8]}, 18),
     ],
-    ids=["otro_curso", "promedio_periodico", "mayor_que_20"],
+    ids=["otro_curso", "promedio_periodico", "mayor_que_20", "exactitud"],
 )
 def test_nota_minima_otros_cursos(curso, notas, resultado):
     assert nota_minima_examen_final(curso, notas) == resultado
+
 
 
 def con_peso(peso):
