@@ -11,6 +11,8 @@
 - Experimente rompiendo el código de calculadora_cursos con 3 puntos para ver cuantos tests se caian y ver inconsistencias
 - Realice la revisión con el subagente para ver que las implementaciones de calculadora cursos y los tests esten de acuerdo con el SPEC.md.
 - Agregue tres reglas deny en .claude/settings.json.
+- Decidi incorporar el caso del float y Fraction, con claude code encontramos el caso que se rompia y se incorporo como criterio de aceptacion y su test
+- Explique en EXPLICACION.md cada linea de calculadora_cursos
 
 ## Horas (tiempo transcurrido desde que abro el día hasta que lo cierro)
 
@@ -21,7 +23,7 @@
 | D24 |  14 dic    |  3h    | 
 | D25 |  15 dic    |  15h   |
 | D26 |  17 dic    |  4h    | 
-| D27 |      |     | 
+| D27 |  18 dic    |  25h   | 
 | D28 |      |     |
 
 Días en cero: 7. Con aviso: 0.
@@ -45,6 +47,8 @@ Días en cero: 7. Con aviso: 0.
 ## Qué falló o me costó
 
 - Falle en las dos predicciones de romper el código, con la rotura 1 y la de Faction por float.
+
+- En la prediccion con test_calculadora_cursos al incorporar el caso de exactitud dije que caerian 4 y solo cayo 1, los otros casos no tienen un resultado exacto que caiga justo en el borde de ceil, y por eso con float dan lo mismo.
 
 ## Pausa
 
@@ -82,9 +86,9 @@ Miércoles 16 dic: Día en 0 sin aviso; me tomé el día.
 
 - Permisos de cmputer use y los conectores para el día 26. (Resuelta: bloqueé computer use y los conectores en este repo con reglas deny, porque el proyecto no los necesita y no quiero que Claude tome capturas ni toque datos de M4G)
 
-- Preguntas de los golden a mi papá: hoy jueves 17, sin más cambios. 
+- Preguntas de los golden a mi papá: hoy jueves 17, sin más cambios. Modificado el 18 dic: se pasa para el domingo 20.
 
-- Cada requisito no tiene su test, se probo al romper el codigo quitando Fraction, la linea 58 no tiene test que la detecte, o agrego un caso donde float y Fraction den resultados distintos o lo sacamos, lo decidimos el dia 27
+- Cada requisito no tiene su test, se probo al romper el codigo quitando Fraction, la linea 58 no tiene test que la detecte, o agrego un caso donde float y Fraction den resultados distintos o lo sacamos, lo decidimos el dia 27. (Resuelta)
 
 ## Reflexión
 
