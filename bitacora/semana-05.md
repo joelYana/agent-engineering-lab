@@ -8,7 +8,7 @@
 - Rompi el codigo para predecir fallas o cambios en los resultados
 - Tomé las lecciones de Chain y Router
 - Probé la regla con 3 consultas difíciles
-- Escribí el SPEC.md con 4 nodos, 7 criterior y 7 casos.
+- Escribí el SPEC.md con 4 nodos, 7 criterios y 7 casos.
 
 ## Horas (tiempo transcurrido desde que abro el día hasta que lo cierro)
 
@@ -26,7 +26,7 @@ Días en cero: 0. Con aviso: 0
 - Crei que .lower tambien resolvia la tilde
 - Esperaba un error al devolver una clave que no existe, y el mensaje se perdió sin aviso. Cambie la clave mensaje por respuesta, y en la terminal no aparecio la clave mensaje, las demas si, siempre tengo que verificar en la terminal, no guiarme solo por mensajes de error
 - Al inicio copie la forma de Simple Graph, agregando texto a una sola clave.
-- Mi regla anterior buscaba pedazos de texto, y "precioso" salía como precio, ahora la nueva revisa palabras separadas para cubrir ese error.
+- Mi regla anterior buscaba pedazos de texto, y "precioso" salía como precio, en el SPEC la nueva regla revisa palabras separadas; falta programarla.
 
 ## Pausa
 
