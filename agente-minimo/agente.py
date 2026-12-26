@@ -9,10 +9,10 @@ def clasifica(state):
     raise NotImplementedError
 
 def responde_precio(state):
-    raise NotImplementedError
+    return {"mensaje":"Déjame revisar el catálogo según la escala"}  
 
 def responde_otro(state):
-    raise NotImplementedError
+    return {"mensaje":"Lo reviso, un momento por favor"}  
 
 def pide_consulta(state):
-    raise NotImplementedError
+    return {"mensaje":"Escríbame su consulta, por favor"}  
