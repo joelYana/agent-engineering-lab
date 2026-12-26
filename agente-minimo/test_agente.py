@@ -8,6 +8,7 @@
 #   5. "Qué precioso campus, ¿puedo visitarlo?"    -> "otro"
 #   6. ""                                          -> "vacia"
 #   7. "   "                                       -> "vacia"
+#   8. "¡Quiero saber el costo!"                   -> "precio"
 #
 # Nodos de respuesta (no leen el estado, devuelven solo "mensaje"):
 #   responde_precio -> {"mensaje": "Déjame revisar el catálogo según la escala"}
@@ -32,6 +33,7 @@ from agente import clasifica, pide_consulta, responde_otro, responde_precio
         ("Qué precioso campus, ¿puedo visitarlo?", "otro"),
         ("", "vacia"),
         ("   ", "vacia"),
+        ("¡Quiero saber el costo!", "precio"),
     ],
 )
 def test_clasifica(consulta, esperado):

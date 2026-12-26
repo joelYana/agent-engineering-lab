@@ -45,6 +45,7 @@ Después de clasifica, según tipo_consulta:
 | 5 | Qué precioso campus, ¿puedo visitarlo? | otro | Lo reviso, un momento por favor |
 | 6 | `""` | vacia | Escríbame su consulta, por favor |
 | 7 | `"   "` | vacia | Escríbame su consulta, por favor |
+| 8 | ¡Quiero saber el costo! | precio | Déjame revisar el catálogo según la escala |
 
 ## Qué queda fuera
 - Preguntas de precio con palabras no listadas.
