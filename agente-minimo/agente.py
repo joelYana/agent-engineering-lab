@@ -3,10 +3,23 @@ from typing import TypedDict
 class State(TypedDict):
     consulta: str
     tipo_consulta: str
-    mensaje: str
+    mensaje: str 
 
 def clasifica(state):
-    raise NotImplementedError
+    texto = state["consulta"].strip().lower()
+    if texto == "":
+        return {"tipo_consulta":"vacia"}    
+
+    palabras_precio = ["pension", "pensión", "mensualidad", "precio", "dinero", "costo",
+                        "precios", "cuesta"]  
+    signos = "¿?¡!.,"
+
+    for palabra in texto.split():
+        palabra_limpia = palabra.strip(signos)
+        if palabra_limpia in palabras_precio:
+            return {"tipo_consulta": "precio"}
+
+    return {"tipo_consulta": "otro"}
 
 def responde_precio(state):
     return {"mensaje":"Déjame revisar el catálogo según la escala"}  
