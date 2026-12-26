@@ -9,6 +9,8 @@
 - Tomé las lecciones de Chain y Router
 - Probé la regla con 3 consultas difíciles
 - Escribí el SPEC.md con 4 nodos, 7 criterios y 7 casos.
+- Implementé agente.py con 4 nodos, 12 tests nuevos en test_agente.py
+- Probé 2 roturas y un caso 8 que salió de una de ellas
 
 ## Horas (tiempo transcurrido desde que abro el día hasta que lo cierro)
 
@@ -16,6 +18,7 @@
 |-----|------------|-----------|
 | D29 | 23 dic     |    16h    |
 | D30 | 24 dic     | 2h 15 min |
+| D31 | 26 dic     | 1h 20 min |
 
 Días en cero: 0. Con aviso: 0
 
@@ -26,7 +29,8 @@ Días en cero: 0. Con aviso: 0
 - Crei que .lower tambien resolvia la tilde
 - Esperaba un error al devolver una clave que no existe, y el mensaje se perdió sin aviso. Cambie la clave mensaje por respuesta, y en la terminal no aparecio la clave mensaje, las demas si, siempre tengo que verificar en la terminal, no guiarme solo por mensajes de error
 - Al inicio copie la forma de Simple Graph, agregando texto a una sola clave.
-- Mi regla anterior buscaba pedazos de texto, y "precioso" salía como precio, en el SPEC la nueva regla revisa palabras separadas; falta programarla.
+- Mi regla anterior buscaba pedazos de texto, y "precioso" salía como precio, en el SPEC la nueva regla revisa palabras separadas;la programé el día 31.
+- Quite cinco signos de la función en agente.py y ningún test falló, hasta que agregue "¡Quiero saber el costo!". Es por esto que agregue el caso 8, pero aun faltan probar los otros casos
 
 ## Pausa
 
