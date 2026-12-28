@@ -1,4 +1,5 @@
 from typing import TypedDict
+from langgraph.graph import StateGraph, START, END
 
 class State(TypedDict):
     consulta: str
@@ -39,4 +40,17 @@ def elige_camino(state):
         return "pide_consulta"
 
 def arma_grafo():
-    raise NotImplementedError
+    builder = StateGraph(State)
+
+    builder.add_node("clasifica", clasifica)
+    builder.add_node("responde_precio", responde_precio)
+    builder.add_node("responde_otro", responde_otro)
+    builder.add_node("pide_consulta", pide_consulta)
+
+    builder.add_edge(START, "clasifica")
+    builder.add_conditional_edges("clasifica", elige_camino)
+    builder.add_edge("responde_precio", END)
+    builder.add_edge("responde_otro", END)
+    builder.add_edge("pide_consulta", END)
+
+    return builder.compile()
