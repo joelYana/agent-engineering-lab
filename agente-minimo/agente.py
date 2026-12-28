@@ -37,7 +37,7 @@ def elige_camino(state):
     elif state["tipo_consulta"] == "otro":
         return "responde_otro"
     elif state["tipo_consulta"] == "vacia":
-            return "pide_consulta"
+        return "pide_consulta"
     else:
         raise ValueError(f"Tipo desconocido: {state['tipo_consulta']}")
 

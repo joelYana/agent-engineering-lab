@@ -15,6 +15,9 @@
 - 11 tests nuevos escritos primero en rojo
 - Probé tres consultas vistas con stream
 - Cumplí el criterio de la semana: el agente corre y el estado se actualiza como se espera.
+- 4 roturas con las predicciones
+- 15 tests nuevos para las 8 palabras, 6 signos
+- La funcion elige_camino en agente.py ahora lanza ValueError
 
 ## Horas (tiempo transcurrido desde que abro el día hasta que lo cierro)
 
@@ -24,6 +27,7 @@
 | D30 | 24 dic     | 2h 15 min |
 | D31 | 26 dic     | 1h 20 min |
 | D32 | 27 dic     | 1h 30 min |
+| D33 | 28 dic     | 4h 40 min |
 
 Días en cero: 0. Con aviso: 0
 
@@ -35,8 +39,9 @@ Días en cero: 0. Con aviso: 0
 - Esperaba un error al devolver una clave que no existe, y el mensaje se perdió sin aviso. Cambie la clave mensaje por respuesta, y en la terminal no aparecio la clave mensaje, las demas si, siempre tengo que verificar en la terminal, no guiarme solo por mensajes de error
 - Al inicio copie la forma de Simple Graph, agregando texto a una sola clave.
 - Mi regla anterior buscaba pedazos de texto, y "precioso" salía como precio, en el SPEC la nueva regla revisa palabras separadas;la programé el día 31.
-- Quite cinco signos de la función en agente.py y ningún test falló, hasta que agregue "¡Quiero saber el costo!". Es por esto que agregue el caso 8, pero aun faltan probar los otros casos
+- Quite cinco signos de la función en agente.py y ningún test falló, hasta que agregue "¡Quiero saber el costo!". Es por esto que agregue el caso 8, pero aun faltan probar los otros casos. El día 33 los probé por completo.
 - Cerré la pestaña que Claude code me abrió en test_agente para hacer los cambios y claude lo interpretó como que rechazaba el cambio y tuve que rehacer el pedido
+- Sucedieron dos cosas, primero crei que sin la arista a END, el postulante no recibiria el mensaje y si lo obtuvo; y luego, en agente.py en la funcion clasifica quite "mensualidad" y "dinero" y ningun test cayo, aunque por dentro el agente si estaba dañado. Con esto concluyo que al ver que ningún test falle no me dice si el cambio hizo daño o no.
 
 ## Pausa
 
