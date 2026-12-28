@@ -11,6 +11,10 @@
 - Escribí el SPEC.md con 4 nodos, 7 criterios y 7 casos.
 - Implementé agente.py con 4 nodos, 12 tests nuevos en test_agente.py
 - Probé 2 roturas y un caso 8 que salió de una de ellas
+- Implementé elige_camino y arma_grafo con la arista condicional
+- 11 tests nuevos escritos primero en rojo
+- Probé tres consultas vistas con stream
+- Cumplí el criterio de la semana: el agente corre y el estado se actualiza como se espera.
 
 ## Horas (tiempo transcurrido desde que abro el día hasta que lo cierro)
 
@@ -19,6 +23,7 @@
 | D29 | 23 dic     |    16h    |
 | D30 | 24 dic     | 2h 15 min |
 | D31 | 26 dic     | 1h 20 min |
+| D32 | 27 dic     | 1h 30 min |
 
 Días en cero: 0. Con aviso: 0
 
@@ -31,6 +36,7 @@ Días en cero: 0. Con aviso: 0
 - Al inicio copie la forma de Simple Graph, agregando texto a una sola clave.
 - Mi regla anterior buscaba pedazos de texto, y "precioso" salía como precio, en el SPEC la nueva regla revisa palabras separadas;la programé el día 31.
 - Quite cinco signos de la función en agente.py y ningún test falló, hasta que agregue "¡Quiero saber el costo!". Es por esto que agregue el caso 8, pero aun faltan probar los otros casos
+- Cerré la pestaña que Claude code me abrió en test_agente para hacer los cambios y claude lo interpretó como que rechazaba el cambio y tuve que rehacer el pedido
 
 ## Pausa
 
