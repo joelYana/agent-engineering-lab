@@ -31,7 +31,12 @@ def pide_consulta(state):
     return {"mensaje":"Escríbame su consulta, por favor"}  
 
 def elige_camino(state):
-    raise NotImplementedError
+    if state["tipo_consulta"] == "precio":
+        return "responde_precio"
+    elif state["tipo_consulta"] == "otro":
+        return "responde_otro"
+    else:
+        return "pide_consulta"
 
 def arma_grafo():
     raise NotImplementedError
