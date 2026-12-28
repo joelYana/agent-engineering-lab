@@ -33,6 +33,16 @@
 #   6. ""                                           -> vacia,  "Escríbame su consulta, por favor"
 #   7. "   "                                        -> vacia,  "Escríbame su consulta, por favor"
 #   8. "¡Quiero saber el costo!"                    -> precio, "Déjame revisar el catálogo según la escala"
+#
+# Palabras de precio (criterio 1): clasifica({"consulta": "quiero saber " + palabra})
+# devuelve {"tipo_consulta": "precio"} para cada una de las 8 palabras:
+#   pension, pensión, mensualidad, precio, dinero, costo, precios, cuesta
+#
+# Signos (paso 2 de clasifica): clasifica({"consulta": signo + "precio" + signo})
+# devuelve {"tipo_consulta": "precio"} para cada uno de los 6 signos:
+#   ¿  ?  ¡  !  .  ,
+#
+# Tipo inválido (criterio 8): elige_camino({"tipo_consulta": "preci"}) lanza ValueError.
 
 import pytest
 
@@ -121,3 +131,34 @@ def test_agente_completo(consulta, tipo, mensaje):
         "tipo_consulta": tipo,
         "mensaje": mensaje,
     }
+
+
+@pytest.mark.parametrize(
+    "palabra",
+    [
+        "pension",
+        "pensión",
+        "mensualidad",
+        "precio",
+        "dinero",
+        "costo",
+        "precios",
+        "cuesta",
+    ],
+)
+def test_clasifica_palabras_de_precio(palabra):
+    assert clasifica({"consulta": "quiero saber " + palabra}) == {
+        "tipo_consulta": "precio"
+    }
+
+
+@pytest.mark.parametrize("signo", ["¿", "?", "¡", "!", ".", ","])
+def test_clasifica_quita_signos(signo):
+    assert clasifica({"consulta": signo + "precio" + signo}) == {
+        "tipo_consulta": "precio"
+    }
+
+
+def test_elige_camino_tipo_invalido():
+    with pytest.raises(ValueError):
+        elige_camino({"tipo_consulta": "preci"})

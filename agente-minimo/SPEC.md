@@ -36,6 +36,7 @@ arma_grafo devuelve el agente compilado
 5. Si tipo_consulta es "otro", el mensaje que debe salir es "Lo reviso, un momento por favor".
 6. Si tipo_consulta es "vacia", el mensaje que debe salir es "Escríbame su consulta, por favor".
 7. La clave 'consulta' no debe cambiar.
+8. Si tipo_consulta no es 'precio', 'otro' ni 'vacia', elige_camino lanza ValueError.
 
 ## Casos
 

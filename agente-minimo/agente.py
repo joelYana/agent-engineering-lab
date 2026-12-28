@@ -36,8 +36,10 @@ def elige_camino(state):
         return "responde_precio"
     elif state["tipo_consulta"] == "otro":
         return "responde_otro"
+    elif state["tipo_consulta"] == "vacia":
+            return "pide_consulta"
     else:
-        return "pide_consulta"
+        raise ValueError(f"Tipo desconocido: {state['tipo_consulta']}")
 
 def arma_grafo():
     builder = StateGraph(State)
