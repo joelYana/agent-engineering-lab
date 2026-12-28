@@ -29,3 +29,9 @@ def responde_otro(state):
 
 def pide_consulta(state):
     return {"mensaje":"Escríbame su consulta, por favor"}  
+
+def elige_camino(state):
+    raise NotImplementedError
+
+def arma_grafo():
+    raise NotImplementedError

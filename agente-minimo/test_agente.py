@@ -1,4 +1,4 @@
-# Casos esperados (SPEC.md), solo nodos; el grafo se prueba después.
+# Casos esperados (SPEC.md)
 #
 # clasifica(estado) -> {"tipo_consulta": ...}
 #   1. "Hola, a cuanto equivale la pension?"      -> "precio"
@@ -17,10 +17,33 @@
 #
 # Inmutabilidad (criterio 7):
 #   clasifica no modifica el diccionario que recibe; 'consulta' no cambia.
+#
+# elige_camino(estado) -> nombre del nodo siguiente, según tipo_consulta:
+#   "precio" -> "responde_precio"
+#   "otro"   -> "responde_otro"
+#   "vacia"  -> "pide_consulta"
+#
+# Agente completo: arma_grafo().invoke({"consulta": ...}) devuelve exactamente
+# {"consulta", "tipo_consulta", "mensaje"}, con los 8 casos de la tabla:
+#   1. "Hola, a cuanto equivale la pension?"        -> precio, "Déjame revisar el catálogo según la escala"
+#   2. "Hola, ¿permiten visita familiar al CAMPUS?" -> otro,   "Lo reviso, un momento por favor"
+#   3. "¿CUÁNTO ES LA PENSIÓN?"                     -> precio, "Déjame revisar el catálogo según la escala"
+#   4. "¿Cuánto cuesta la carrera?"                 -> precio, "Déjame revisar el catálogo según la escala"
+#   5. "Qué precioso campus, ¿puedo visitarlo?"     -> otro,   "Lo reviso, un momento por favor"
+#   6. ""                                           -> vacia,  "Escríbame su consulta, por favor"
+#   7. "   "                                        -> vacia,  "Escríbame su consulta, por favor"
+#   8. "¡Quiero saber el costo!"                    -> precio, "Déjame revisar el catálogo según la escala"
 
 import pytest
 
-from agente import clasifica, pide_consulta, responde_otro, responde_precio
+from agente import (
+    arma_grafo,
+    clasifica,
+    elige_camino,
+    pide_consulta,
+    responde_otro,
+    responde_precio,
+)
 
 
 @pytest.mark.parametrize(
@@ -59,3 +82,42 @@ def test_clasifica_no_modifica_el_estado():
     copia = dict(estado)
     clasifica(estado)
     assert estado == copia
+
+
+@pytest.mark.parametrize(
+    "tipo, nodo",
+    [
+        ("precio", "responde_precio"),
+        ("otro", "responde_otro"),
+        ("vacia", "pide_consulta"),
+    ],
+)
+def test_elige_camino(tipo, nodo):
+    assert elige_camino({"tipo_consulta": tipo}) == nodo
+
+
+MSG_PRECIO = "Déjame revisar el catálogo según la escala"
+MSG_OTRO = "Lo reviso, un momento por favor"
+MSG_VACIA = "Escríbame su consulta, por favor"
+
+
+@pytest.mark.parametrize(
+    "consulta, tipo, mensaje",
+    [
+        ("Hola, a cuanto equivale la pension?", "precio", MSG_PRECIO),
+        ("Hola, ¿permiten visita familiar al CAMPUS?", "otro", MSG_OTRO),
+        ("¿CUÁNTO ES LA PENSIÓN?", "precio", MSG_PRECIO),
+        ("¿Cuánto cuesta la carrera?", "precio", MSG_PRECIO),
+        ("Qué precioso campus, ¿puedo visitarlo?", "otro", MSG_OTRO),
+        ("", "vacia", MSG_VACIA),
+        ("   ", "vacia", MSG_VACIA),
+        ("¡Quiero saber el costo!", "precio", MSG_PRECIO),
+    ],
+)
+def test_agente_completo(consulta, tipo, mensaje):
+    agente = arma_grafo()
+    assert agente.invoke({"consulta": consulta}) == {
+        "consulta": consulta,
+        "tipo_consulta": tipo,
+        "mensaje": mensaje,
+    }

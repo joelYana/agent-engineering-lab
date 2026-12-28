@@ -25,6 +25,9 @@ Después de clasifica, según tipo_consulta:
 - "otro" -> responde_otro
 - "vacia" -> pide_consulta
 
+elige_camino escoge que ruta toma despues de la clasificación
+arma_grafo devuelve el agente compilado
+
 ## Criterios de aceptación
 1. Si la consulta contiene una palabra de la lista, en mayúsculas o minúsculas, tipo_consulta es "precio".
 2. Si la consulta contiene, por ejemplo, la palabra "precioso" y ninguna palabra de la lista, tipo_consulta es "otro". Se debe leer por palabras.
