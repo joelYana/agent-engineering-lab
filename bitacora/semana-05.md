@@ -18,6 +18,10 @@
 - 4 roturas con las predicciones
 - 15 tests nuevos para las 8 palabras, 6 signos
 - La funcion elige_camino en agente.py ahora lanza ValueError
+- Tome lecciones de Agent y Agent with Memory
+- Revision con un subagente con hallazgos comprobados
+- En agente.py, agregue cuatro signos mas y el caso '???'
+- EXPLICACION.md de agente.py
 
 ## Horas (tiempo transcurrido desde que abro el día hasta que lo cierro)
 
@@ -28,6 +32,8 @@
 | D31 | 26 dic     | 1h 20 min |
 | D32 | 27 dic     | 1h 30 min |
 | D33 | 28 dic     | 4h 40 min |
+| D34 | 30 dic     | 18h 20 min |
+
 
 Días en cero: 0. Con aviso: 0
 
@@ -42,6 +48,7 @@ Días en cero: 0. Con aviso: 0
 - Quite cinco signos de la función en agente.py y ningún test falló, hasta que agregue "¡Quiero saber el costo!". Es por esto que agregue el caso 8, pero aun faltan probar los otros casos. El día 33 los probé por completo.
 - Cerré la pestaña que Claude code me abrió en test_agente para hacer los cambios y claude lo interpretó como que rechazaba el cambio y tuve que rehacer el pedido
 - Sucedieron dos cosas, primero crei que sin la arista a END, el postulante no recibiria el mensaje y si lo obtuvo; y luego, en agente.py en la funcion clasifica quite "mensualidad" y "dinero" y ningun test cayo, aunque por dentro el agente si estaba dañado. Con esto concluyo que al ver que ningún test falle no me dice si el cambio hizo daño o no.
+- El subagente dijo que el criterio 7 estaba cubierto a medias y, al revisar el assert, no era cierto. Se dio otro caso donde al usar el subagente de claude code menciona algo que no es cierto en mi codigo de tests que lo compruebo por lo cual siempre sera seguro revisar por mi cuenta antes de creer en todo lo que dice.
 
 ## Pausa
 
