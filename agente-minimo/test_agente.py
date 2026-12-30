@@ -9,6 +9,7 @@
 #   6. ""                                          -> "vacia"
 #   7. "   "                                       -> "vacia"
 #   8. "¡Quiero saber el costo!"                   -> "precio"
+#   9. "???"                                       -> "vacia"
 #
 # Nodos de respuesta (no leen el estado, devuelven solo "mensaje"):
 #   responde_precio -> {"mensaje": "Déjame revisar el catálogo según la escala"}
@@ -24,7 +25,7 @@
 #   "vacia"  -> "pide_consulta"
 #
 # Agente completo: arma_grafo().invoke({"consulta": ...}) devuelve exactamente
-# {"consulta", "tipo_consulta", "mensaje"}, con los 8 casos de la tabla:
+# {"consulta", "tipo_consulta", "mensaje"}, con los 9 casos de la tabla:
 #   1. "Hola, a cuanto equivale la pension?"        -> precio, "Déjame revisar el catálogo según la escala"
 #   2. "Hola, ¿permiten visita familiar al CAMPUS?" -> otro,   "Lo reviso, un momento por favor"
 #   3. "¿CUÁNTO ES LA PENSIÓN?"                     -> precio, "Déjame revisar el catálogo según la escala"
@@ -33,14 +34,16 @@
 #   6. ""                                           -> vacia,  "Escríbame su consulta, por favor"
 #   7. "   "                                        -> vacia,  "Escríbame su consulta, por favor"
 #   8. "¡Quiero saber el costo!"                    -> precio, "Déjame revisar el catálogo según la escala"
+#   9. "???"                                        -> vacia, "Escríbame su consulta, por favor"
+
 #
 # Palabras de precio (criterio 1): clasifica({"consulta": "quiero saber " + palabra})
 # devuelve {"tipo_consulta": "precio"} para cada una de las 8 palabras:
 #   pension, pensión, mensualidad, precio, dinero, costo, precios, cuesta
 #
 # Signos (paso 2 de clasifica): clasifica({"consulta": signo + "precio" + signo})
-# devuelve {"tipo_consulta": "precio"} para cada uno de los 6 signos:
-#   ¿  ?  ¡  !  .  ,
+# devuelve {"tipo_consulta": "precio"} para cada uno de los 10 signos:
+#   ¿  ?  ¡  !  .  ,  :  ;  (  )
 #
 # Tipo inválido (criterio 8): elige_camino({"tipo_consulta": "preci"}) lanza ValueError.
 
@@ -67,6 +70,7 @@ from agente import (
         ("", "vacia"),
         ("   ", "vacia"),
         ("¡Quiero saber el costo!", "precio"),
+        ("???", "vacia"),
     ],
 )
 def test_clasifica(consulta, esperado):
@@ -122,6 +126,7 @@ MSG_VACIA = "Escríbame su consulta, por favor"
         ("", "vacia", MSG_VACIA),
         ("   ", "vacia", MSG_VACIA),
         ("¡Quiero saber el costo!", "precio", MSG_PRECIO),
+        ("???", "vacia", MSG_VACIA),
     ],
 )
 def test_agente_completo(consulta, tipo, mensaje):
@@ -152,7 +157,7 @@ def test_clasifica_palabras_de_precio(palabra):
     }
 
 
-@pytest.mark.parametrize("signo", ["¿", "?", "¡", "!", ".", ","])
+@pytest.mark.parametrize("signo", ["¿", "?", "¡", "!", ".", ",", ":", ";", "(", ")"])
 def test_clasifica_quita_signos(signo):
     assert clasifica({"consulta": signo + "precio" + signo}) == {
         "tipo_consulta": "precio"

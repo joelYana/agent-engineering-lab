@@ -8,12 +8,13 @@ class State(TypedDict):
 
 def clasifica(state):
     texto = state["consulta"].strip().lower()
-    if texto == "":
+    signos = "¿?¡!.,:;()"
+
+    if texto.strip(signos + " ") == "":
         return {"tipo_consulta":"vacia"}    
 
     palabras_precio = ["pension", "pensión", "mensualidad", "precio", "dinero", "costo",
                         "precios", "cuesta"]  
-    signos = "¿?¡!.,"
 
     for palabra in texto.split():
         palabra_limpia = palabra.strip(signos)
